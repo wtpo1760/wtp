@@ -19,6 +19,7 @@ Repository snapshot: `0287a1075ebedd0230664827c36d8900913b306d` (main, retrieved
 | B-04 | `05222024MMMnews.html` | `9e2c358b0d5633242f235435c51aa6d3cd8cec3f` | Reviewed newsletter transcription; selected copied excerpt in 04. |
 | B-04a | `imgz1760/05222024_MMMnews/05222024_MMMresponseCCSDRECALL_en.pdf` | `733fd49df190d895df6b8f4cb47750da0c9f9b57` | Newsletter PDF; binary not reviewed. |
 | B-05 | `imgz1760/04042024_MMMhoc_480.mov` | `034c007bc1108402d52d0f93b6da81bf4e0ceddc` | April 4 HOC video candidate; not reviewed. |
+| B-05b | [April 4 HOC adopted minutes](https://hsh.sfgov.org/wp-content/uploads/2024/05/HOC-April-4-2024-Meeting-Minutes-Adopted.pdf) | Official external source | Reviewed item 14, pp. 11–12; [source note](../03_Testimony_and_Transcripts/B-05b_HOC_2024-04-04_Adopted_Minutes.md) confirms nomination context. |
 | B-06 | `imgz1760/HHale/Hale_06282024_RCA.pdf` | `2ecc719eb6aef7d604e2acdd4ac35ceb96d6224d` | Hale/RCA correspondence candidate; binary not reviewed. |
 | B-07 | `RCAinside.html` | `787fef7cc10375f696a6d217a2cdace21926b8b4` | Reviewed attributed editorial commentary; not independent factual verification. |
 | E-01 | `MMMelection.html` | `59ce11d4a83ba3ca7c522fb66c5a88e939d57494` | Reviewed election objection; not Pine Street evidence. |

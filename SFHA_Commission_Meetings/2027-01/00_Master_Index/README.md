@@ -21,6 +21,7 @@ Prepared December 18, 2026. Source repository snapshot: 0287a1075ebedd0230664827
 ## Key chronology supported by repository transcriptions
 - January 25, 2024: CCSD Board appointment of interim president, according to the board documents transcribed in A-01/A-02.
 - March 28, 2024: stated grounds and motion to recall, according to A-01/A-02.
+- April 4, 2024: HOC meeting, agenda item 14, LHCB Seat 11 nomination recorded in [official adopted minutes (B-05b)](../03_Testimony_and_Transcripts/B-05b_HOC_2024-04-04_Adopted_Minutes.md).
 - April 25, 2024: board vote on recall; general membership motion for separate membership-revocation vote, per A-01. The actual outcome of the latter has not been confirmed.
 - May 1, 2024: dated notice to affiliate boards (A-01).
 - May 22, 2024: newsletter response advocating proposed RCA oversight (B-04).
